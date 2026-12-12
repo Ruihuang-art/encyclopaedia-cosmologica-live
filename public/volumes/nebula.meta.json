@@ -1,0 +1,14 @@
+{
+  "size": 128,
+  "structureRadius": 8,
+  "halfSize": 16,
+  "seed": 3.1,
+  "extinction": 1.6,
+  "format": "rgba8",
+  "lightSteps": 48,
+  "bytes": 8388608,
+  "densNonZero": 89970,
+  "outNonZero": 89970,
+  "url": "/volumes/nebula-128.bin",
+  "bakedAt": "2026-10-05T16:12:10.583Z"
+}

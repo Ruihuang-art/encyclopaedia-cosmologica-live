@@ -1,0 +1,8 @@
+CosmoStencil (title face of 宇宙百科全书) is a modified version of:
+  - Audiowide, Copyright (c) 2012 Brian J. Bonislawsky DBA Astigmatic (AOETI), Reserved Font Name "Audiowide"
+  - ZCOOL QingKe HuangYou, Copyright 2018 The ZCOOL QingKe HuangYou Project Authors
+Modifications: subset, CJK widened and emboldened, stencil cuts applied; renamed (no Reserved Font Name is used).
+Built by scripts/fonts/build_stencil.py.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+Full text: https://openfontlicense.org/open-font-license-official-text/

@@ -1,0 +1,216 @@
+{
+ "version": 1,
+ "note": "GLYPHSEG tile units (kit_swap --segment). Rest pose x∈[0,L] L = unit length, y∈[-a,a], z∈[-b,b] as supplied (not rescaled); tile length on a span = (L/a) × section a, pivot x=0 end centre.",
+ "units": {
+  "straight_band": {
+   "glb": "/kitbash/segments/straight_band.glb?v=4ccf829f78",
+   "L": 3.226,
+   "a": 1,
+   "b": 0.654,
+   "tris": 2985,
+   "compliant": true,
+   "b_over_a_src": 0.654,
+   "src": "straight_band.glb",
+   "installed": "2026-10-07T21:22:23.353Z"
+  },
+  "straight_band_B": {
+   "glb": "/kitbash/segments/straight_band_B.glb?v=653903a187",
+   "L": 2.8,
+   "a": 1,
+   "b": 0.654,
+   "tris": 2726,
+   "compliant": true,
+   "b_over_a_src": 0.654,
+   "src": "straight_band_B.glb",
+   "installed": "2026-10-07T21:22:23.357Z"
+  },
+  "straight_deck": {
+   "glb": "/kitbash/segments/straight_deck.glb?v=520382a591",
+   "L": 3.6,
+   "a": 1.275,
+   "b": 1,
+   "tris": 2982,
+   "compliant": true,
+   "b_over_a_src": 0.784,
+   "src": "straight_deck.glb",
+   "installed": "2026-10-07T21:22:23.361Z"
+  },
+  "straight_deck_B": {
+   "glb": "/kitbash/segments/straight_deck_B.glb?v=67a26071e1",
+   "L": 2.8,
+   "a": 1.275,
+   "b": 1,
+   "tris": 3000,
+   "compliant": true,
+   "b_over_a_src": 0.784,
+   "src": "straight_deck_B.glb",
+   "installed": "2026-10-07T21:22:23.364Z"
+  },
+  "straight_blade": {
+   "glb": "/kitbash/segments/straight_blade.glb?v=69ac8a7632",
+   "L": 4,
+   "a": 0.23682,
+   "b": 1,
+   "tris": 2714,
+   "compliant": true,
+   "b_over_a_src": 4.223,
+   "src": "straight_blade.glb",
+   "installed": "2026-10-08T01:20:45.975Z"
+  },
+  "straight_band_perf": {
+   "glb": "/kitbash/segments/straight_band_perf.glb?v=a5c4a5d3f7",
+   "L": 3.226,
+   "a": 1,
+   "b": 0.654,
+   "tris": 994,
+   "compliant": null,
+   "b_over_a_src": null,
+   "src": "straight_band",
+   "installed": "2026-10-07T21:22:23.355Z"
+  },
+  "straight_band_lo": {
+   "glb": "/kitbash/segments/straight_band_lo.glb?v=d76367e659",
+   "L": 3.226,
+   "a": 1,
+   "b": 0.654,
+   "tris": 420,
+   "compliant": null,
+   "b_over_a_src": 0.654,
+   "src": "straight_band",
+   "installed": "2026-10-08T01:01:09.993Z"
+  },
+  "straight_band_B_lo": {
+   "glb": "/kitbash/segments/straight_band_B_lo.glb?v=3dd74df683",
+   "L": 2.8,
+   "a": 1,
+   "b": 0.654,
+   "tris": 424,
+   "compliant": null,
+   "b_over_a_src": 0.654,
+   "src": "straight_band_B",
+   "installed": "2026-10-08T01:01:09.996Z"
+  },
+  "straight_deck_lo": {
+   "glb": "/kitbash/segments/straight_deck_lo.glb?v=c259992a11",
+   "L": 3.6,
+   "a": 1.275,
+   "b": 1,
+   "tris": 428,
+   "compliant": null,
+   "b_over_a_src": 0.784,
+   "src": "straight_deck",
+   "installed": "2026-10-08T01:01:09.988Z"
+  },
+  "straight_deck_B_lo": {
+   "glb": "/kitbash/segments/straight_deck_B_lo.glb?v=3c2d8f0921",
+   "L": 2.8,
+   "a": 1.275,
+   "b": 1,
+   "tris": 432,
+   "compliant": null,
+   "b_over_a_src": 0.784,
+   "src": "straight_deck_B",
+   "installed": "2026-10-08T01:01:09.991Z"
+  },
+  "straight_band_B_perf": {
+   "glb": "/kitbash/segments/straight_band_B_perf.glb?v=ad0f9a7cf1",
+   "L": 2.8,
+   "a": 1,
+   "b": 0.654,
+   "tris": 1232,
+   "compliant": null,
+   "b_over_a_src": null,
+   "src": "straight_band_B",
+   "installed": "2026-10-07T21:22:23.359Z"
+  },
+  "straight_deck_perf": {
+   "glb": "/kitbash/segments/straight_deck_perf.glb?v=49a7419ac9",
+   "L": 3.6,
+   "a": 1.275,
+   "b": 1,
+   "tris": 994,
+   "compliant": null,
+   "b_over_a_src": null,
+   "src": "straight_deck",
+   "installed": "2026-10-07T21:22:23.362Z"
+  },
+  "straight_deck_B_perf": {
+   "glb": "/kitbash/segments/straight_deck_B_perf.glb?v=b897f37e09",
+   "L": 2.8,
+   "a": 1.275,
+   "b": 1,
+   "tris": 1272,
+   "compliant": null,
+   "b_over_a_src": null,
+   "src": "straight_deck_B",
+   "installed": "2026-10-07T21:22:23.366Z"
+  },
+  "straight_blade_perf": {
+   "glb": "/kitbash/segments/straight_blade_perf.glb?v=560fd19e2f",
+   "L": 4,
+   "a": 0.23682,
+   "b": 1,
+   "tris": 904,
+   "compliant": null,
+   "b_over_a_src": null,
+   "src": "straight_blade",
+   "installed": "2026-10-08T01:20:45.977Z"
+  },
+  "straight_blade_B": {
+   "glb": "/kitbash/segments/straight_blade_B.glb?v=316a65b14f",
+   "L": 2.8,
+   "a": 0.23682,
+   "b": 1,
+   "tris": 2764,
+   "compliant": true,
+   "b_over_a_src": 4.223,
+   "src": "straight_blade_B.glb",
+   "installed": "2026-10-08T01:20:45.980Z"
+  },
+  "straight_blade_B_perf": {
+   "glb": "/kitbash/segments/straight_blade_B_perf.glb?v=ffb97a77cb",
+   "L": 2.8,
+   "a": 0.23682,
+   "b": 1,
+   "tris": 1350,
+   "compliant": null,
+   "b_over_a_src": null,
+   "src": "straight_blade_B",
+   "installed": "2026-10-08T01:20:45.983Z"
+  },
+  "straight_oct_B": {
+   "glb": "/kitbash/segments/straight_oct_B.glb?v=779494cd5f",
+   "L": 3.7,
+   "a": 1,
+   "b": 1.15,
+   "tris": 538,
+   "compliant": false,
+   "b_over_a_src": 1.15,
+   "src": "straight_oct_B.glb",
+   "installed": "2026-10-08T07:24:34.979Z"
+  },
+  "cap_deck": {
+   "glb": "/kitbash/segments/cap_deck.glb?v=cfb3fceeb0",
+   "L": 1.8,
+   "a": 1.275,
+   "b": 1,
+   "tris": 1336,
+   "compliant": false,
+   "b_over_a_src": 0.784,
+   "src": "cap_deck.glb",
+   "installed": "2026-10-08T07:31:35.777Z"
+  },
+  "straight_oct_B_lo": {
+   "glb": "/kitbash/segments/straight_oct_B_lo.glb?v=e2bdad17b8",
+   "L": 3.7,
+   "a": 1,
+   "b": 1.15,
+   "tris": 268,
+   "compliant": true,
+   "b_over_a_src": 1.15,
+   "src": "straight_oct_B_lo.glb",
+   "installed": "2026-10-08T07:50:11.817Z"
+  }
+ },
+ "updated": "2026-10-08T07:50:11.818Z"
+}

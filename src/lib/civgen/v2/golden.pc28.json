@@ -1,0 +1,134 @@
+{
+  "version": 2,
+  "slots": "d3ef4279d4f4537a",
+  "seeds": {
+    "1": {
+      "code": "CV2-0000001",
+      "name": "澄砂所",
+      "latin": "Chunrvorm",
+      "gesture": "glyphOrrery",
+      "layout": "scatter",
+      "descriptors": {
+        "layout": "scatter",
+        "language": "带式",
+        "mix": "硬骨软肤",
+        "star": "GIANT"
+      },
+      "meta": "d213258572b7f20a",
+      "geo": "4c0960e64402eb7f",
+      "verts": 3160
+    },
+    "777": {
+      "code": "CV2-00000R9",
+      "name": "熵环所",
+      "latin": "Zithchethaeer",
+      "gesture": "glyphRadiate",
+      "layout": "single",
+      "descriptors": {
+        "layout": "单星",
+        "language": "刃式",
+        "mix": "软体硬甲",
+        "star": "PULSAR"
+      },
+      "meta": "f05bcbc874119118",
+      "geo": "e98bd93c2f2036e7",
+      "verts": 2482
+    },
+    "778": {
+      "code": "CV2-00000RA",
+      "name": "铬垣宫",
+      "latin": "Miaszialum",
+      "gesture": "glyphOrrery",
+      "layout": "single",
+      "descriptors": {
+        "layout": "单星",
+        "language": "带式",
+        "mix": "硬骨软肤",
+        "star": "GIANT"
+      },
+      "meta": "1e27476a18bb9e50",
+      "geo": "0ffc96ae7511cf00",
+      "verts": 1937
+    },
+    "20261006": {
+      "code": "CV2-00KAA4E",
+      "name": "熵砂院",
+      "latin": "Vethquun",
+      "gesture": "glyphCloud",
+      "layout": "single",
+      "descriptors": {
+        "layout": "单星",
+        "language": "刃式",
+        "mix": "软体硬甲",
+        "star": "QUASAR"
+      },
+      "meta": "cec6c685d8d81de8",
+      "geo": "c13b2c94026a43d5",
+      "verts": 3995
+    },
+    "1422602126": {
+      "code": "CV2-1ACPBWE",
+      "name": "珀漪堡",
+      "latin": "Rorxdroalzok",
+      "gesture": "glyphOrrery",
+      "layout": "binary",
+      "descriptors": {
+        "layout": "双星",
+        "language": "带式",
+        "mix": "软势硬缀",
+        "star": "QUASAR"
+      },
+      "meta": "c827d0a0c85981d2",
+      "geo": "7098d01bd4379898",
+      "verts": 1580
+    },
+    "3029827731": {
+      "code": "CV2-2T9F04K",
+      "name": "墟镜群",
+      "latin": "Zelkushu",
+      "gesture": "glyphGeodesic",
+      "layout": "scatter",
+      "descriptors": {
+        "layout": "scatter",
+        "language": "带式",
+        "mix": "软体硬甲",
+        "star": "QUASAR"
+      },
+      "meta": "cb35d91ff13e10da",
+      "geo": "025fc3cf17949ffe",
+      "verts": 4108
+    },
+    "3735928559": {
+      "code": "CV2-3FAVFQF",
+      "name": "棘阙府",
+      "latin": "Zaekuleim",
+      "gesture": "glyphSoccer",
+      "layout": "hub",
+      "descriptors": {
+        "layout": "中心辐射",
+        "language": "甲板式",
+        "mix": "硬势软缀",
+        "star": "DWARF"
+      },
+      "meta": "013a0fd8c5682edc",
+      "geo": "aab22a81b1fe7344",
+      "verts": 47676
+    },
+    "4095591191": {
+      "code": "CV2-3T1VGRQ",
+      "name": "沧炬群",
+      "latin": "Vimthur",
+      "gesture": "glyphGeodesic",
+      "layout": "binary",
+      "descriptors": {
+        "layout": "双星",
+        "language": "刃式",
+        "mix": "软体硬甲",
+        "star": "GIANT"
+      },
+      "meta": "375c939ec010164b",
+      "geo": "57c7012d9170cc52",
+      "verts": 2054
+    }
+  }
+}

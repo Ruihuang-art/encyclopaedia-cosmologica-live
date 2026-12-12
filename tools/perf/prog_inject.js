@@ -1,0 +1,5 @@
+(() => { const P = WebGL2RenderingContext.prototype; window.__progT = []; const sh2prog = new WeakMap(); const info = new WeakMap();
+const oa = P.attachShader; P.attachShader = function (p, s) { sh2prog.set(s, p); return oa.call(this, p, s); };
+const nameOf = (gl, p) => { try { let n = ''; for (const s of gl.getAttachedShaders(p)) { const src = gl.getShaderSource(s); const m = src.match(/#define SHADER_NAME (.*)/); if (m) return m[1]; n += src.length + 'ch/'; const u = src.match(/uniform \w+ (u\w+)/); if (u) n += u[1] + '/'; } return n; } catch { return '?'; } };
+for (const k of ['getShaderInfoLog', 'getProgramInfoLog', 'getActiveUniform']) { const o = P[k]; P[k] = function (x, ...a) { const t = performance.now(); try { return o.call(this, x, ...a); } finally { const d = performance.now() - t; const p = k === 'getShaderInfoLog' ? sh2prog.get(x) : x; if (p && d > 5) { let e = info.get(p); if (!e) { e = [nameOf(this, p), 0, Math.round(t)]; info.set(p, e); window.__progT.push(e); } e[1] = +(e[1] + d).toFixed(1); } } }; }
+})();

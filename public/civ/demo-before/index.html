@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <link rel="icon" href="data:," /><!-- pcJwst14: no /favicon.ico 404 -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>星云缠绕 · Nebula Wrap Demo</title>
+
+    <!-- studio-claim perf A/B: pre-fix bundle (kept for the PC before/after fps test) -->
+    <script src="/civ/demo-before/perf-hud-ab.js"></script>
+    <script type="module" crossorigin src="/civ/demo-before/assets/index-xVUFXaYz.js"></script>
+    <link rel="stylesheet" crossorigin href="/civ/demo-before/assets/index-COPUYo8a.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="c"></canvas>
+
+      <div id="drop-zone" class="hidden">
+        <p>拖放 GLB 模型到此处</p>
+        <p class="hint">Drop GLB to replace megastructure</p>
+      </div>
+
+      <aside id="hud-controls" class="hud panel">
+        <h1>星云缠绕</h1>
+        <p class="sub">Nebula Wrap · Star Kitbash</p>
+        <p class="mode-badge">模式 Mode：星云缠绕（自由形态巨构 · 单/多星文明 + 体积星云）</p>
+
+        <label class="row">
+          <input type="checkbox" id="auto-rotate" checked />
+          <span>自动旋转 Auto-rotate</span>
+        </label>
+
+        <label class="row">
+          <input type="checkbox" id="bloom-enabled" checked />
+          <span>辉光 Bloom</span>
+        </label>
+
+        <label class="row">
+          <span>辉光强度 Strength</span>
+          <input type="range" id="bloom" min="0" max="3" step="0.05" value="0.65" />
+          <span class="val" id="bloom-val">0.42</span>
+        </label>
+
+        <label class="row">
+          <input type="checkbox" id="flare-enabled" checked />
+          <span>镜头光晕 Lens flare</span>
+        </label>
+
+        <label class="row">
+          <span>光晕强度 Flare</span>
+          <input type="range" id="flare" min="0" max="2" step="0.05" value="0.6" />
+          <span class="val" id="flare-val">0.60</span>
+        </label>
+
+        <label class="row">
+          <input type="checkbox" id="grain-enabled" checked />
+          <span>胶片颗粒 Film grain</span>
+        </label>
+
+        <label class="row">
+          <span>颗粒强度 Grain</span>
+          <input type="range" id="grain" min="0" max="0.2" step="0.005" value="0.045" />
+          <span class="val" id="grain-val">0.045</span>
+        </label>
+
+        <label class="row">
+          <span>曝光 Exposure</span>
+          <input type="range" id="exposure" min="0.2" max="2.5" step="0.05" value="1.35" />
+          <span class="val" id="exposure-val">1.35</span>
+        </label>
+
+        <label class="row">
+          <span>星云强度 Nebula</span>
+          <input type="range" id="nebula" min="0" max="2" step="0.05" value="1.35" />
+          <span class="val" id="nebula-val">1.35</span>
+        </label>
+
+        <label class="row">
+          <input type="checkbox" id="perf-mode" checked />
+          <span>性能模式 Perf</span>
+        </label>
+
+        <label class="row">
+          <input type="checkbox" id="tripo-parts" />
+          <span>Tripo 部件 Greybox ⇄ Tripo</span>
+        </label>
+
+        <div class="kitbash-block">
+          <div class="section-label">随机组合 · 种子驱动 Diversity</div>
+          <div class="row file-row kitbash-actions">
+            <button id="reroll-kitbash" type="button" class="primary-action">随机组合</button>
+          </div>
+          <p class="gesture-readout" id="gesture-readout">—</p>
+          <p class="hint" id="model-hint">seed — · 形态 / 星体外观 / 星云光学 均由种子抽取</p>
+          <details class="kit-options">
+            <summary>可选覆盖 Options（倾向 / 布局 / 星云）</summary>
+            <div class="section-label">倾向 Genre（仅加权，不锁定）</div>
+            <div class="chip-row" id="genre-row" role="group" aria-label="倾向">
+              <button type="button" class="chip active" data-genre="free">free</button>
+              <button type="button" class="chip" data-genre="disc">disc</button>
+              <button type="button" class="chip" data-genre="cage">cage</button>
+              <button type="button" class="chip" data-genre="shell">shell</button>
+            </div>
+            <div class="section-label">布局 Layout</div>
+            <div class="chip-row" id="layout-row" role="group" aria-label="布局">
+              <button type="button" class="chip active" data-layout="auto">自动</button>
+              <button type="button" class="chip" data-layout="single" title="单星">single</button>
+              <button type="button" class="chip" data-layout="binary" title="双星">binary</button>
+              <button type="button" class="chip" data-layout="triangle" title="三星">triangle</button>
+              <button type="button" class="chip" data-layout="hub" title="中心辐射">hub</button>
+              <button type="button" class="chip" data-layout="kite" title="四边形">kite</button>
+              <button type="button" class="chip" data-layout="cross">cross</button>
+              <button type="button" class="chip" data-layout="scatter">scatter</button>
+              <button type="button" class="chip" data-layout="twinHub">twinHub</button>
+            </div>
+            <div class="section-label">星云覆盖 Nebula（可选；默认随种子）</div>
+            <div class="chip-row" id="nebula-look-row" role="group" aria-label="星云外观">
+              <button type="button" class="chip" data-nebula="auto" title="跟随种子">自动</button>
+              <button type="button" class="chip" data-nebula="oil" title="油膜（形态/光学；色系随种子）">oil</button>
+              <button type="button" class="chip" data-nebula="cool" title="冷透（前向散射强）">cool</button>
+              <button type="button" class="chip" data-nebula="warm" title="暖厚（薄膜厚、尘多）">warm</button>
+              <button type="button" class="chip" data-nebula="thin" title="薄">thin</button>
+              <button type="button" class="chip" data-nebula="dense" title="密">dense</button>
+            </div>
+            <div class="row file-row kitbash-actions">
+              <button id="use-procedural" type="button">程序化</button>
+              <button id="pick-model" type="button">选择模型…</button>
+              <input type="file" id="model-file" accept=".glb,.gltf,model/gltf-binary,model/gltf+json" hidden />
+            </div>
+          </details>
+        </div>
+      </aside>
+
+      <aside id="hud-perf" class="hud panel">
+        <div><span class="k">FPS</span><span id="fps">—</span></div>
+        <div><span class="k">Tris</span><span id="tris">—</span></div>
+        <div><span class="k">Draw</span><span id="draws">—</span></div>
+        <div><span class="k">Heap</span><span id="heap">—</span></div>
+        <div class="avg"><span class="k">Avg5s</span><span id="avg-fps">…</span></div>
+      </aside>
+
+      <div id="status" class="hud">加载中…</div>
+    </div>
+
+  </body>
+</html>

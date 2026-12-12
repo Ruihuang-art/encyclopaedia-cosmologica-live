@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "convention": {
+    "x": "along path 0..L",
+    "y": "section a",
+    "z": "section b"
+  },
+  "generatedAt": "2026-10-05T12:13:52.483Z",
+  "components": {
+    "hullPlate": {
+      "id": "hullPlate",
+      "label": "船体板",
+      "role": "surface",
+      "set": "hard",
+      "family": "deck",
+      "kitbashPart": "destroyerPlates",
+      "deform": {
+        "bendAxis": "x",
+        "stretchMin": 0.5,
+        "stretchMax": 2.6,
+        "sectionAxes": [
+          "y",
+          "z"
+        ],
+        "allowTwist": 0.35,
+        "jointPinch": 0.018
+      },
+      "sockets": {
+        "a": {
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "N": [
+            -1,
+            0,
+            0
+          ],
+          "kind": "plate",
+          "inset": 0.04
+        },
+        "b": {
+          "at": [
+            1,
+            0,
+            0
+          ],
+          "N": [
+            1,
+            0,
+            0
+          ],
+          "kind": "plate",
+          "inset": 0.04
+        }
+      },
+      "layoutEdgeRoles": [
+        "arch",
+        "twin",
+        "skin"
+      ],
+      "tripo": {
+        "clayOnly": true,
+        "keepEnds": true,
+        "refineStyle": "sci-fi hard-surface hull plating, chamfered panels, no neon",
+        "avoid": "props, HUD, lights-as-geometry, text"
+      }
+    },
+    "ribPanel": {
+      "id": "ribPanel",
+      "label": "脊肋镶板",
+      "role": "surface",
+      "set": "soft",
+      "family": "blade",
+      "kitbashPart": "ribPanels",
+      "deform": {
+        "bendAxis": "x",
+        "stretchMin": 0.55,
+        "stretchMax": 2.2,
+        "sectionAxes": [
+          "y",
+          "z"
+        ],
+        "allowTwist": 0.55,
+        "jointPinch": 0.022
+      },
+      "sockets": {
+        "a": {
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "N": [
+            -1,
+            0,
+            0
+          ],
+          "kind": "rib",
+          "inset": 0.05
+        },
+        "b": {
+          "at": [
+            1,
+            0,
+            0
+          ],
+          "N": [
+            1,
+            0,
+            0
+          ],
+          "kind": "rib",
+          "inset": 0.05
+        }
+      },
+      "layoutEdgeRoles": [
+        "arch",
+        "truss",
+        "twist"
+      ],
+      "tripo": {
+        "clayOnly": true,
+        "keepEnds": true,
+        "refineStyle": "sci-fi structural rib panel, soft bevel, heat-shield tile rhythm",
+        "avoid": "fabric skirts, neon sticks, bamboo spines"
+      }
+    },
+    "softShell": {
+      "id": "softShell",
+      "label": "软壳片",
+      "role": "surface",
+      "set": "soft",
+      "family": "ribbon",
+      "kitbashPart": "counterShell",
+      "deform": {
+        "bendAxis": "x",
+        "stretchMin": 0.6,
+        "stretchMax": 3,
+        "sectionAxes": [
+          "y",
+          "z"
+        ],
+        "allowTwist": 0.85,
+        "jointPinch": 0.03
+      },
+      "sockets": {
+        "a": {
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "N": [
+            -1,
+            0,
+            0
+          ],
+          "kind": "rim",
+          "inset": 0.06
+        },
+        "b": {
+          "at": [
+            1,
+            0,
+            0
+          ],
+          "N": [
+            1,
+            0,
+            0
+          ],
+          "kind": "rim",
+          "inset": 0.06
+        }
+      },
+      "layoutEdgeRoles": [
+        "skin",
+        "catenary",
+        "arch"
+      ],
+      "tripo": {
+        "clayOnly": true,
+        "keepEnds": true,
+        "refineStyle": "organic sci-fi soft shell gore, Ma Yansong / Hadid flowing mass",
+        "avoid": "hard greeble clutter, emissive neon, bolted seams"
+      }
+    },
+    "bridgeMember": {
+      "id": "bridgeMember",
+      "label": "桥跨构件",
+      "role": "line",
+      "set": "soft",
+      "family": "deck",
+      "kitbashPart": null,
+      "deform": {
+        "bendAxis": "x",
+        "stretchMin": 0.7,
+        "stretchMax": 4,
+        "sectionAxes": [
+          "y",
+          "z"
+        ],
+        "allowTwist": 0.65,
+        "jointPinch": 0.028,
+        "trumpetEnds": true
+      },
+      "sockets": {
+        "a": {
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "N": [
+            -1,
+            0,
+            0
+          ],
+          "kind": "bridge",
+          "inset": 0.08
+        },
+        "b": {
+          "at": [
+            1,
+            0,
+            0
+          ],
+          "N": [
+            1,
+            0,
+            0
+          ],
+          "kind": "bridge",
+          "inset": 0.08
+        }
+      },
+      "layoutEdgeRoles": [
+        "arch",
+        "twin",
+        "twist",
+        "catenary",
+        "truss",
+        "skin"
+      ],
+      "tripo": {
+        "clayOnly": true,
+        "keepEnds": true,
+        "refineStyle": "sci-fi megastructure bridge member, trumpet fuse into sockets, continuous loft",
+        "avoid": "thin bolted sticks, chain-link, cables as sole structure"
+      }
+    }
+  },
+  "files": [
+    {
+      "id": "hullPlate",
+      "file": "clay_hullPlate.glb",
+      "bytes": 15336,
+      "L": 1,
+      "a": 0.14,
+      "b": 0.035,
+      "tris": 760
+    },
+    {
+      "id": "ribPanel",
+      "file": "clay_ribPanel.glb",
+      "bytes": 16564,
+      "L": 1,
+      "a": 0.18,
+      "b": 0.045,
+      "tris": 828
+    },
+    {
+      "id": "softShell",
+      "file": "clay_softShell.glb",
+      "bytes": 21468,
+      "L": 1,
+      "a": 0.16,
+      "b": 0.08,
+      "tris": 1100
+    },
+    {
+      "id": "bridgeMember",
+      "file": "clay_bridgeMember.glb",
+      "bytes": 22620,
+      "L": 1,
+      "a": 0.12,
+      "b": 0.07,
+      "tris": 1160
+    }
+  ]
+}

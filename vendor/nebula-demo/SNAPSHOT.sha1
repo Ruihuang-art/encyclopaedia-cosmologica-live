@@ -1,0 +1,18 @@
+5ec4d6b5cef69480cabbfe4bff5f67f09ae9d335  ./index.html
+b2020c1d165a5a23a1e52db36d53929a4890ad30  ./package-lock.json
+5cc62e256beae59a49953d52ca0c8d06e49f03bf  ./package.json
+63fb5a571e61fb180791b71c162d21e91a9556f1  ./src/bake-offline.js
+1fba6b33f61c082674aa2d006e1498b4aeb5ce53  ./src/emissive-v5.js
+063b62df4ecfd4d85990bff8ee220658e86427a2  ./src/hero-view.js
+5ec4d6b5cef69480cabbfe4bff5f67f09ae9d335  ./src/index.html
+d9211d085b29299a54238772f216cef97b941bfa  ./src/kitbash.js
+012c69185c442cde95edd9b67e9a21b4fb3fdaaa  ./src/main.js
+f77dab205fd1ed3bc6a2e1dd9f6eca6472285038  ./src/megastructure.js
+07b013373556e637e2d2417a9a3daeaabb37d139  ./src/nebula.js
+9cdc5f19a091333aa76dc3d99eb592319a8406e2  ./src/perf-hud.js
+729cd1b22ec05a30b9444b4b574244c1ade3d0e2  ./src/postfx.js
+e3fee456f71cb75e045c9ad59f4dbc066146b756  ./src/sacred-glyph.js
+b2771157c37470aed386f9859f0f180f46347ed2  ./src/style.css
+2ab93185586d05ebbfdd669df0907543482a07dc  ./src/tripo-components.js
+d090e351bade1a5e19b926dd8d30726438046e36  ./vite.config.js
+source: vendor T4d 2026-10-15T20:00:25+08:00

@@ -1,0 +1,13 @@
+{
+  "name": "kit-swap",
+  "private": true,
+  "type": "module",
+  "description": "Swap Tripo-generated glbs into public/kitbash/modules.glb (studio-claim preview)",
+  "dependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "draco3dgltf": "^1.5.7",
+    "meshoptimizer": "^1.3.0"
+  }
+}
